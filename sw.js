@@ -2,8 +2,8 @@
 // Sürüm ve dosya listesi derlemede build/sw-manifest.js tarafından doldurulur.
 // Geliştirme sunucusunda kaydedilmez (src/main.js).
 
-const VERSION = '2e39720b8171';
-const PRECACHE = ["./", "assets/goruntule-D3a5dzz1.js", "assets/main-CnoonFqV.js", "assets/pdf-BHx8b9rl.js", "assets/pdf.worker.min-CjEcRF4W.mjs", "assets/pdf.worker.min-DI4FfYVf.js", "assets/viewPackage-BSJSASva.js", "assets/viewPackage-CE_QenbE.css", "fonts/IBMPlexMono-Bold.woff2", "fonts/IBMPlexMono-Medium.woff2", "fonts/IBMPlexMono-Regular.woff2", "fonts/IBMPlexMono-SemiBold.woff2", "fonts/IBMPlexSans-Bold.woff2", "fonts/IBMPlexSans-Medium.woff2", "fonts/IBMPlexSans-Regular.woff2", "fonts/IBMPlexSans-SemiBold.woff2", "fonts/OFL-IBM-Plex.txt", "goruntule.html", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "index.html", "manifest.webmanifest"];
+const VERSION = '4f2f7138767b';
+const PRECACHE = ["./", "assets/goruntule-DBsuErKF.js", "assets/main-Bf-c3MLa.js", "assets/pdf-BHx8b9rl.js", "assets/pdf.worker.min-CjEcRF4W.mjs", "assets/pdf.worker.min-DI4FfYVf.js", "assets/viewPackage-B4AZpXB6.js", "assets/viewPackage-CE_QenbE.css", "fonts/IBMPlexMono-Bold.woff2", "fonts/IBMPlexMono-Medium.woff2", "fonts/IBMPlexMono-Regular.woff2", "fonts/IBMPlexMono-SemiBold.woff2", "fonts/IBMPlexSans-Bold.woff2", "fonts/IBMPlexSans-Medium.woff2", "fonts/IBMPlexSans-Regular.woff2", "fonts/IBMPlexSans-SemiBold.woff2", "fonts/OFL-IBM-Plex.txt", "goruntule.html", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "index.html", "manifest.webmanifest"];
 const CACHE = `yama-${VERSION}`;
 
 self.addEventListener('install', (event) => {
