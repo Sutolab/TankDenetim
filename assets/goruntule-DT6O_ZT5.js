@@ -1,4 +1,4 @@
-import{On as e,ht as t,jn as n,kn as r,n as i,r as a,xt as o}from"./viewPackage-CazgeEUu.js";o(),t();var s=document.getElementById(`app`);function c(){n(s,r`
+import{On as e,ht as t,jn as n,kn as r,n as i,r as a,xt as o}from"./viewPackage-BhT5xZVu.js";o(),t();var s=document.getElementById(`app`);function c(){n(s,r`
     <main class="view-open">
       <form class="view-open__card" novalidate>
         <h1 class="t-title-2">${e(`lock`,{size:22})} Tank görüntüleyici</h1>
